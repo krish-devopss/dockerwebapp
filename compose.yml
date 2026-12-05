@@ -5,6 +5,8 @@ services:
    image: krishn23/manual:db
    ports:
      - "3306:3306"
+   deploy:
+     replicas: 2
    networks:
      - mynetwork
 
@@ -12,6 +14,8 @@ services:
    image: krishn23/manual:app
    ports:
      - "1111:8080"
+   deploy:
+     replicas: 2
    depends_on:
      - "devopsdb"
    networks:
