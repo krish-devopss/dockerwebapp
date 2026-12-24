@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: cont-1
-          image: krishn23/k8sproject1:app
+          image: krishn23/k8s1:javapp
           ports:
             - containerPort: 8080
       imagePullSecrets:
