@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: cont-1
-          image: krishn23/k8sproject1:db
+          image: krishn23/k8s1:javadb
           ports:
             - containerPort: 3306
       imagePullSecrets:
